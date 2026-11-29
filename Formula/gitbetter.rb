@@ -1,8 +1,8 @@
 class Gitbetter < Formula
   desc "Streamline repetitive git workflows (push, commit, tag) into small set of interactive commands"
   homepage "https://github.com/pointmatic/gitbetter"
-  url "https://github.com/pointmatic/gitbetter/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "338b0ee87eb214f3335ad22bb74264a660f4d476d0a0f9d2fd8f4f7852688a43"
+  url "https://github.com/pointmatic/gitbetter/archive/refs/tags/v1.9.1.tar.gz"
+  sha256 "d88d9d38f6fcd45f2e5a94eae9ed296b0a109f41fe381e1f3a045a4967f9bc19"
   license "Apache-2.0"
 
   def install
