@@ -1,8 +1,8 @@
 class Pyve < Formula
   desc "Single, easy entry point for all your virtual environments"
   homepage "https://pointmatic.github.io/pyve"
-  url "https://github.com/pointmatic/pyve/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "14dd46814684a1c5f15a445e1e309aacc9c6449da3e5b510e0b4a59049ee85e8"
+  url "https://github.com/pointmatic/pyve/archive/refs/tags/v3.3.2.tar.gz"
+  sha256 "411cd96755589cec78f9d9f1fd6c18b131d6d9ac91368e941afd9b84268d18d3"
   license "Apache-2.0"
 
   # tomllib (used by pyve) requires Python >= 3.11. This brew Python only
